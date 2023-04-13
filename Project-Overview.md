@@ -2,4 +2,4 @@
 
 Ideally we wont use Django's build in webserver to render the application, unless it is used for local easy testing of functionality, but rather it will function as REST API (possibly using Django Ninja) which can be embedded into an arbitrary website using JavaScript / TypeScript.
 
-We intend to use PostgreSQL as the backend Database as well as a server-sent event system for updating the view when new questions are listed or rankings have changed. 
+We intend to use PostgreSQL as the backend Database as well as a server-sent event system for updating the view when new questions are listed, rankings have changed et cetera.
