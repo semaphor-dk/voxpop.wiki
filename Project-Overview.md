@@ -3,3 +3,7 @@
 Ideally we won't use Django's build in webserver to render the application, unless it is used for local easy testing of functionality, but rather it will function as REST API (possibly using Django Ninja) which can be embedded into an arbitrary website using JavaScript / TypeScript.
 
 We intend to use PostgreSQL as the backend Database as well as a server-sent event system for updating the view when new questions are listed, rankings have changed et cetera.
+
+Work in progress ER diagram:
+
+![voxpop](https://user-images.githubusercontent.com/130657020/232531032-ad096ab7-cc0f-4c79-a847-5eff70cf005c.jpeg)
