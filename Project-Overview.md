@@ -6,4 +6,5 @@ We intend to use PostgreSQL as the backend Database as well as a server-sent eve
 
 Work in progress ER diagram:
 
-![voxpop](https://user-images.githubusercontent.com/130657020/232531032-ad096ab7-cc0f-4c79-a847-5eff70cf005c.jpeg)
+
+![voxpop](https://user-images.githubusercontent.com/130657020/233331357-5b5d92bc-3e19-4d12-ab08-c4d3ee8bc84f.jpeg)
