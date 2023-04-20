@@ -4,6 +4,12 @@ Ideally we won't use Django's build in webserver to render the application, unle
 
 We intend to use PostgreSQL as the backend Database as well as a server-sent event system for updating the view when new questions are listed, rankings have changed et cetera.
 
+---
+
+A voxpop can be "attached" to any event by means of a shared key or ID. 
+Questions can then be fetched, posted and voted upon according to ID from the django application.
+A voxpop can be set up to require authentication and as an anonymous service.
+
 Work in progress ER diagram:
 
 
